@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CalculateurMoyenneScolaire/CalculateurMoyenneScolaire.vcxproj" Id="fc5aa62d-89da-44f4-9e41-ae3d322d4232" />
+</Solution>
